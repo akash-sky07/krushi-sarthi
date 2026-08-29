@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+backend/.env
+
+# Uploaded images (keep the folder, ignore its contents)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
